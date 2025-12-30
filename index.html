@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto:wght@300;400;500;700&display=swap">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header-wrapper">
+        <header class="navbar">
+            <div class="nav-container">
+                <div class="nav-left">
+                    <a href="#" class="logo-link">
+                        <img src="./assets/images/Firebase-icon-Logo-PNG-SVG-Vector.png" alt="Firebase logo"
+                            class="logo-img">
+                        <span class="logo-text">Firebase</span>
+                    </a>
+                    <nav class="nav-links">
+                        <a href="#" class="nav-item">Products <span
+                                class="material-icons dropdown-icon">arrow_drop_down</span></a>
+                        <a href="#" class="nav-item">Solutions <span
+                                class="material-icons dropdown-icon">arrow_drop_down</span></a>
+                        <a href="#" class="nav-item">Pricing</a>
+                        <a href="#" class="nav-item">Docs</a>
+                        <a href="#" class="nav-item">More <span
+                                class="material-icons dropdown-icon">arrow_drop_down</span></a>
+                    </nav>
+                </div>
+                <div class="nav-right">
+                    <div class="search-box">
+                        <span class="material-icons search-icon">search</span>
+                        <input type="text" placeholder="Search" class="search-input">
+                    </div>
+                    <a href="#" class="console-link">Go to console</a>
+                    <a href="#" class="profile-link">
+                        <span class="material-icons">account_circle</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <div class="main-wrapper">
+        <div class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Make your app the best it can be</h1>
+                    <p class="hero-subtitle">
+                        Firebase is an app development platform that helps you build and grow apps and games users love.
+                        Backed by Google and trusted by millions of businesses around the world.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary">Get started</a>
+                        <a href="#" class="btn btn-secondary">Try a demo</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="code-illustration">
+                        <div class="code-line"><span class="code-tag">&lt;firebase-app&gt;</span></div>
+                        <div class="code-line indent"><span class="code-keyword">const</span> app = <span
+                                class="code-func">initializeApp</span>({</div>
+                        <div class="code-line double-indent">apiKey: <span class="code-string">"..."</span>,</div>
+                        <div class="code-line double-indent">authDomain: <span class="code-string">"..."</span>,</div>
+                        <div class="code-line double-indent">projectId: <span class="code-string">"..."</span></div>
+                        <div class="code-line indent">});</div>
+                        <div class="code-line"><span class="code-tag">&lt;/firebase-app&gt;</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="brands">
+            <p class="brands-title">Trusted by the largest apps and games</p>
+            <div class="brands-grid">
+                <div class="brand-item">Duolingo</div>
+                <div class="brand-item">The New York Times</div>
+                <div class="brand-item">Trivago</div>
+                <div class="brand-item">Wattpad</div>
+                <div class="brand-item">Gameloft</div>
+                <div class="brand-item">Alibaba</div>
+            </div>
+        </div>
+        <div class="products">
+            <div class="products-header">
+                <h2 class="section-title">Products to build and grow your app</h2>
+                <p class="section-subtitle">Accelerate app development with fully managed backend infrastructure.</p>
+            </div>
+
+            <div class="products-container">
+                <div class="product-card">
+                    <div class="card-icon build-icon">
+                        <span class="material-icons">build</span>
+                    </div>
+                    <h3 class="card-title">Build</h3>
+                    <p class="card-desc">Accelerate app development with fully managed backend infrastructure.</p>
+                    <ul class="product-list">
+                        <li>Cloud Firestore</li>
+                        <li>Authentication</li>
+                        <li>Cloud Functions</li>
+                        <li>Hosting</li>
+                        <li>Cloud Storage</li>
+                    </ul>
+                    <a href="#" class="card-link">View all Build products</a>
+                </div>
+                <div class="product-card">
+                    <div class="card-icon monitor-icon">
+                        <span class="material-icons">speed</span>
+                    </div>
+                    <h3 class="card-title">Release & Monitor</h3>
+                    <p class="card-desc">Release with confidence and monitor performance and stability.</p>
+                    <ul class="product-list">
+                        <li>Crashlytics</li>
+                        <li>Performance Monitoring</li>
+                        <li>Test Lab</li>
+                        <li>App Distribution</li>
+                    </ul>
+                    <a href="#" class="card-link">View all Release & Monitor products</a>
+                </div>
+                <div class="product-card">
+                    <div class="card-icon engage-icon">
+                        <span class="material-icons">analytics</span>
+                    </div>
+                    <h3 class="card-title">Engage</h3>
+                    <p class="card-desc">Boost user engagement with rich analytics, A/B testing, and messaging
+                        campaigns.
+                    </p>
+                    <ul class="product-list">
+                        <li>Google Analytics</li>
+                        <li>Remote Config</li>
+                        <li>Cloud Messaging</li>
+                        <li>Dynamic Links</li>
+                    </ul>
+                    <a href="#" class="card-link">View all Engage products</a>
+                </div>
+            </div>
+        </div>
+        <div class="integrations">
+            <div class="integrations-header">
+                <h2 class="section-title">Easily integrate with your team's favorite tools</h2>
+                <p class="section-subtitle">Firebase works seamlessly with other Google products and top development
+                    tools.
+                </p>
+            </div>
+            <div class="integrations-grid">
+                <div class="integration-item">
+                    <span class="material-icons">flutter_dash</span>
+                    <span>Flutter</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">ads_click</span>
+                    <span>Google Ads</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">monetization_on</span>
+                    <span>AdMob</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">store</span>
+                    <span>Google Play</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">bar_chart</span>
+                    <span>Data Studio</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">storage</span>
+                    <span>BigQuery</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">chat</span>
+                    <span>Slack</span>
+                </div>
+                <div class="integration-item">
+                    <span class="material-icons">bug_report</span>
+                    <span>Jira</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="extensions">
+            <div class="ext-container">
+                <div class="ext-content">
+                    <h2 class="ext-title">Integrate effortlessly</h2>
+                    <p class="ext-desc">Extensions let you add functionality to your app in minutes, using pre-packaged
+                        solutions.</p>
+                    <a href="#" class="btn btn-primary">Explore Extensions</a>
+                </div>
+                <div class="ext-visual">
+                    <div class="ext-card">Resize Images</div>
+                    <div class="ext-card">Translate Text</div>
+                    <div class="ext-card">Trigger Email</div>
+                </div>
+            </div>
+        </div>
+        <div class="news">
+            <div class="news-container">
+                <div class="news-header">
+                    <h2 class="section-title">Keep up to date on everything Firebase</h2>
+                    <a href="#" class="btn btn-text">View all news <span class="material-icons">arrow_forward</span></a>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card">
+                        <div class="news-img" style="background-color: #e8f0fe;"></div>
+                        <div class="news-text">
+                            <h4>Firebase Summit 2024</h4>
+                            <p>Watch the keynote and sessions on demand.</p>
+                            <a href="#">Read more</a>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-img" style="background-color: #fce8e6;"></div>
+                        <div class="news-text">
+                            <h4>New Firebase Extensions</h4>
+                            <p>Check out the latest extensions to power up your app.</p>
+                            <a href="#">Read more</a>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-img" style="background-color: #e6f4ea;"></div>
+                        <div class="news-text">
+                            <h4>Improve App Quality</h4>
+                            <p>Learn how to use Crashlytics and Performance Monitoring.</p>
+                            <a href="#">Read more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cta-section">
+            <div class="cta-container">
+                <h2>Get started with Firebase today</h2>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary">Get started</a>
+                    <a href="#" class="btn btn-secondary">Try a demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-wrapper">
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Learn</h4>
+                        <a href="#">Guides</a>
+                        <a href="#">Reference</a>
+                        <a href="#">Samples</a>
+                        <a href="#">Libraries</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Stay Connected</h4>
+                        <a href="#">Blog</a>
+                        <a href="#">Firebase Summit</a>
+                        <a href="#">Firebase Meetups</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>About</h4>
+                        <a href="#">About Firebase</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Privacy</a>
+                        <a href="#">Google Cloud Platform</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Contact Support</a>
+                        <a href="#">Stack Overflow</a>
+                        <a href="#">Status Dashboard</a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-logo">
+                        <span class="material-icons" style="font-size: 24px; color: #5f6368;">adb</span>
+                        <span style="font-size: 20px; font-weight: 500; color: #5f6368; margin-left: 8px;">Google</span>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="#">Android</a>
+                        <a href="#">Chrome</a>
+                        <a href="#">Firebase</a>
+                        <a href="#">Google Cloud</a>
+                        <a href="#">All Products</a>
+                    </div>
+                    <div class="footer-lang">
+                        <span class="material-icons" style="font-size: 18px;">language</span>
+                        <span>English</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</html>
